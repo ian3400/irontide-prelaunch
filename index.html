@@ -114,11 +114,8 @@ body{margin:0;background:#092139}
 .it-form .submitted-message{font-size:1.1rem;color:#fff}
 @media(max-width:640px){.it-form .hs-form fieldset.form-columns-2 .hs-form-field{width:100%;float:none;padding:0!important}}
 
-.it-steps{list-style:none;margin-top:22px;display:grid;gap:16px;counter-reset:step}
-.it-steps li{display:flex;gap:14px;align-items:flex-start;counter-increment:step}
-.it-steps li::before{content:counter(step);flex:none;width:28px;height:28px;margin-top:1px;border:2px solid var(--sky);border-radius:50%;
-  display:flex;align-items:center;justify-content:center;font-family:'Industry','Barlow Condensed','Arial Narrow',sans-serif;
-  font-weight:700;font-size:.95rem;color:var(--sky)}
+.it-steps{list-style:none;margin-top:22px;display:grid;gap:16px}
+.it-steps li{display:flex;gap:14px;align-items:flex-start}
 .it-steps strong{display:block;font-family:'Industry','Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;
   text-transform:uppercase;letter-spacing:1px;color:#fff;font-size:1.05rem}
 .it-steps p{font-size:.95rem;opacity:.88}
@@ -202,12 +199,12 @@ body{margin:0;background:#092139}
         <hr class="it-rule">
         <p>See the difference on your own boat. Tell us a little about what you're working on and we'll get an IronTide sample headed your way.</p>
         <p class="it-trust"><svg class="it-ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#5FCFF9" stroke-width="2"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#5FCFF9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Dealers &amp; wholesale welcome</p>
-        <ol class="it-steps">
-          <li><div><strong>Tell us about your project</strong><p>Fill out the form with what you're protecting &mdash; trailer, deck, bilge, or hardware &mdash; and where to ship.</p></div></li>
-          <li><div><strong>We match the right product</strong><p>Our team reviews your request and picks the IronTide coating that fits the job. We may follow up with a quick question.</p></div></li>
-          <li><div><strong>Your sample ships free</strong><p>Samples typically ship within 3&ndash;5 business days, with prep and application tips included.</p></div></li>
-          <li><div><strong>Dealers get a direct line</strong><p>Shops and distributors hear from us directly about pricing, wholesale terms, and stocking IronTide.</p></div></li>
-        </ol>
+        <ul class="it-steps">
+          <li><svg class="it-ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#5FCFF9" stroke-width="2"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#5FCFF9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Industrial-grade protection</strong><p>The same coating standard that keeps bridges and pipelines standing, made for your boat.</p></div></li>
+          <li><svg class="it-ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#5FCFF9" stroke-width="2"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#5FCFF9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Stops rust where it starts</strong><p>Zinc-rich cold galvanizing for steel trailers, brackets, and hardware already showing rust.</p></div></li>
+          <li><svg class="it-ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#5FCFF9" stroke-width="2"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#5FCFF9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Built for salt, sun, and standing water</strong><p>Formulated to hold up to UV, constant flex, and the punishment of life on the water.</p></div></li>
+          <li><svg class="it-ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#5FCFF9" stroke-width="2"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#5FCFF9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Do the job once</strong><p>Prep it right, put IronTide on, and skip redoing the same work next season.</p></div></li>
+        </ul>
       </div>
       <div class="it-form">
         <!-- ===== HUBSPOT FORM EMBED: Request a Sample ===== -->
