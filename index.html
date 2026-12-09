@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IronTide Marine Coatings | Industrial Tough, Boater Built</title>
+<meta name="description" content="Industrial-grade protection for boats, trailers, and hardware, built by people who work on their own boats. Request a sample from the IronTide line.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@600;700&display=swap">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#092139}
+.it-page{--navy:#092139;--navy2:#0C2B4C;--blue:#2458A7;--sky:#5FCFF9;--gray:#F3FDFF;
+  font-family:'Industry Book','Industry','Barlow',sans-serif;background:var(--navy);color:var(--gray);
+  font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.it-page *{box-sizing:border-box;margin:0;padding:0}
+.it-page img{max-width:100%;display:block}
+.it-wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.it-page h1,.it-page h2,.it-pt,.it-tile h3,.it-big,.it-strip,.it-btn,.it-trust{
+  font-family:'Industry','Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase}
+.it-page h1{font-size:clamp(2.6rem,6.5vw,4.6rem);line-height:1.02;letter-spacing:.5px;color:#fff}
+.it-page h2{font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1.05;letter-spacing:.5px;color:#fff;margin-bottom:16px}
+.it-sky{color:var(--sky)}
+.it-page p{max-width:62ch}
+.it-rule{border:none;border-top:2px solid var(--sky);width:min(420px,70%);margin:22px 0}
+.it-btn{display:inline-block;font-size:1.02rem;letter-spacing:1px;text-decoration:none;
+  padding:15px 30px;cursor:pointer;border:2px solid var(--sky)}
+.it-btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.it-solid{background:var(--sky);color:var(--navy)}
+.it-solid:hover{background:#fff;border-color:#fff}
+.it-ghost{background:transparent;color:var(--sky)}
+.it-ghost:hover{color:#fff;border-color:#fff}
+.it-ck{width:26px;height:26px;flex:none;margin-top:2px}
+.it-ctas{display:flex;gap:16px;flex-wrap:wrap;margin:30px 0 56px}
+
+/* Header */
+.it-header{padding:22px 0;border-bottom:1px solid rgba(95,207,249,.18)}
+.it-header .it-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.it-logo{width:200px;height:auto}
+.it-header .it-btn{padding:10px 20px;font-size:.92rem}
+
+/* Hero */
+.it-hero{padding:72px 0 0}
+.it-hgrid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:24px;align-items:start}
+.it-sub{font-size:1.14rem;margin-top:4px}
+.it-trust{display:flex;align-items:center;gap:10px;margin:24px 0 4px;font-weight:600;letter-spacing:1.5px;color:#fff;font-size:1.05rem}
+.it-can{width:100%;max-width:360px;margin:0 auto -150px;position:relative;z-index:2;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45))}
+.it-photo{background:url('assets/irontide-rail.webp') center/cover;min-height:330px}
+
+/* Investment tiles */
+.it-invest{padding:72px 0 64px}
+.it-tiles{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px}
+.it-tile{background:var(--navy2);border-left:4px solid var(--sky);padding:26px 24px}
+.it-tile h3{letter-spacing:1px;font-size:1.15rem;color:var(--sky);margin-bottom:8px}
+.it-tile p{font-size:.98rem;opacity:.92}
+
+/* Why IronTide */
+.it-why{padding:64px 0 72px;border-top:1px solid rgba(95,207,249,.25)}
+.it-why h2{color:var(--sky)}
+.it-list{list-style:none;margin-top:28px;display:grid;gap:26px;max-width:760px}
+.it-list li{display:flex;gap:16px;align-items:flex-start}
+.it-pt{letter-spacing:1px;font-size:1.25rem;color:#fff;display:block;margin-bottom:4px}
+.it-list p{opacity:.92}
+
+/* Request a Sample */
+.it-sample{padding:72px 0 80px;background:var(--navy2);border-top:4px solid var(--sky);scroll-margin-top:0}
+.it-sgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px;align-items:start}
+.it-form{background:#fff;color:#092139;padding:32px 28px;min-height:360px}
+.it-form-placeholder{border:2px dashed #9fb3c8;min-height:300px;display:flex;align-items:center;justify-content:center;
+  text-align:center;padding:24px;color:#5a6f86;font-size:.95rem}
+
+/* Banner bands */
+.it-bandline{padding:40px 24px;text-align:center}
+.it-big{letter-spacing:1.5px;font-size:clamp(1.3rem,3.4vw,2rem);color:#fff}
+.it-strip{background:var(--sky);color:var(--navy);text-align:center;padding:16px 24px;letter-spacing:2px;font-size:clamp(.95rem,2.4vw,1.25rem)}
+
+/* Footer */
+.it-footer{padding:28px 0;font-size:.85rem;opacity:.7;text-align:center}
+
+@media(max-width:860px){
+  .it-hgrid{grid-template-columns:1fr}
+  .it-can{max-width:250px;margin:10px auto -110px}
+  .it-photo{min-height:240px}
+  .it-sgrid{grid-template-columns:1fr;gap:32px}
+}
+@media(max-width:640px){
+  .it-tiles{grid-template-columns:1fr}
+  .it-logo{width:150px}
+  .it-header .it-btn{display:none}
+}
+</style>
+</head>
+<body>
+<div class="it-page">
+
+  <!-- HEADER -->
+  <header class="it-header">
+    <div class="it-wrap">
+      <a href="#top" aria-label="IronTide Marine Coatings home"><img class="it-logo" src="assets/irontide-logo-white_1784128867__82576.original.webp" alt="IronTide Marine Coatings"></a>
+      <a class="it-btn it-solid" href="#request-a-sample">Request a Sample</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- SECTION 1 — HERO -->
+    <section class="it-hero"><div class="it-wrap"><div class="it-hgrid">
+      <div>
+        <h1>Industrial Tough.<br><span class="it-sky">Built by Boaters.</span></h1>
+        <hr class="it-rule">
+        <p class="it-sub">Salt, sun, and standing water never stop working on your boat. IronTide fights back with industrial-strength protection &mdash; the same standard that keeps bridges and pipelines standing &mdash; made for the trailers, decks, and hardware you&rsquo;ve invested in.</p>
+        <p class="it-trust"><svg class="it-ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#5FCFF9" stroke-width="2"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#5FCFF9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Made in the USA</p>
+        <div class="it-ctas">
+          <a class="it-btn it-solid" href="#request-a-sample">Request a Sample</a>
+          <a class="it-btn it-ghost" href="#request-a-sample">Dealer &amp; Wholesale</a>
+        </div>
+      </div>
+      <img class="it-can" src="assets/irontide-can.webp" alt="IronTide Galvanizing Spray 12 oz aerosol can">
+    </div></div></section>
+    <div class="it-photo" role="img" aria-label="Galvanized steel railing over open water"></div>
+
+    <!-- SECTION 2 — MAKE YOUR INVESTMENT LAST -->
+    <section class="it-invest"><div class="it-wrap">
+      <h2>Make Your Investment Last.</h2>
+      <p>A boat is one of the biggest investments you'll make, and salt, water, and time go to work on it the day it launches. Every chipped trailer frame, slick deck, and rusting bracket is money coming off what it's worth &mdash; and a job you'll be doing again next season. IronTide protects the places boats fail first, so the work you put in holds and the investment lasts.</p>
+      <div class="it-tiles">
+        <div class="it-tile"><h3>Trailer &amp; Hardware Protection</h3><p>Zinc-rich cold galvanizing for steel trailers, hardware, and anything that has started to rust.</p></div>
+        <div class="it-tile"><h3>Deck &amp; Non-Skid</h3><p>A tough, grippy deck coating for surfaces that take foot traffic, sun, and salt at once.</p></div>
+        <div class="it-tile"><h3>Bilge</h3><p>A coating for the bilge and enclosed spaces, where access is bad and failure stays hidden until it doesn't.</p></div>
+        <div class="it-tile"><h3>Bonding &amp; Repair</h3><p>Marine adhesives and repair compounds for assembly, fastening, and fixing what came loose.</p></div>
+      </div>
+    </div></section>
+
+    <!-- SECTION 3 — WHY IRONTIDE -->
+    <section class="it-why"><div class="it-wrap">
+      <h2>Why IronTide</h2>
+      <ul class="it-list">
+        <li><svg class="it-ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#5FCFF9" stroke-width="2"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#5FCFF9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><span class="it-pt">Built by Boaters</span><p>We put our own hours into building, restoring, and fixing boats. We know what it is like to stand in the marina store choosing between products that don't hold up, because we have bought them.</p></div></li>
+        <li><svg class="it-ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#5FCFF9" stroke-width="2"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#5FCFF9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><span class="it-pt">Held to the Industrial Standard</span><p>We come from industrial coatings, where the job calls for the toughest material available and anything less fails in the field. Salt, UV, standing water, and constant flex punish a boat just as hard. Boaters shouldn't have to settle for less.</p></div></li>
+        <li><svg class="it-ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#5FCFF9" stroke-width="2"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#5FCFF9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><span class="it-pt">Do It Once</span><p>The whole point of a tougher coating is not doing the job again next season. Prep it right, put IronTide on, and get back on the water.</p></div></li>
+      </ul>
+    </div></section>
+
+    <!-- SECTION 4 — REQUEST A SAMPLE (HubSpot form) -->
+    <section class="it-sample" id="request-a-sample"><div class="it-wrap"><div class="it-sgrid">
+      <div>
+        <h2>Request a <span class="it-sky">Sample</span></h2>
+        <hr class="it-rule">
+        <p>See the difference on your own boat. Tell us a little about what you're working on and we'll get an IronTide sample headed your way.</p>
+        <p class="it-trust"><svg class="it-ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#5FCFF9" stroke-width="2"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#5FCFF9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Dealers &amp; wholesale welcome</p>
+      </div>
+      <div class="it-form">
+        <!-- ===== HUBSPOT FORM EMBED: paste the embed code below, replacing the placeholder div ===== -->
+        <div class="it-form-placeholder">HubSpot &ldquo;Request a Sample&rdquo; form embed goes here</div>
+        <!-- ===== END HUBSPOT FORM EMBED ===== -->
+      </div>
+    </div></div></section>
+
+    <!-- SECTION 5 — BANNER BANDS -->
+    <div class="it-bandline"><span class="it-big">Protect Your Steel. Protect Your Investment.</span></div>
+    <div class="it-strip">Trailer &amp; Hardware &nbsp;&bull;&nbsp; Deck &amp; Non-Skid &nbsp;&bull;&nbsp; Bilge &nbsp;&bull;&nbsp; Bonding &amp; Repair</div>
+
+  </main>
+
+  <footer class="it-footer"><div class="it-wrap">&copy; 2026 IronTide Marine Coatings. Made in the USA.</div></footer>
+</div>
+</body>
+</html>
