@@ -67,8 +67,6 @@ body{margin:0;background:#092139}
 .it-sample{padding:72px 0 80px;background:var(--navy2);border-top:4px solid var(--sky);scroll-margin-top:0}
 .it-sgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px;align-items:start}
 .it-form{background:#fff;color:#092139;padding:32px 28px;min-height:360px}
-.it-form-placeholder{border:2px dashed #9fb3c8;min-height:300px;display:flex;align-items:center;justify-content:center;
-  text-align:center;padding:24px;color:#5a6f86;font-size:.95rem}
 
 /* Banner bands */
 .it-bandline{padding:40px 24px;text-align:center}
@@ -151,8 +149,15 @@ body{margin:0;background:#092139}
         <p class="it-trust"><svg class="it-ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#5FCFF9" stroke-width="2"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#5FCFF9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Dealers &amp; wholesale welcome</p>
       </div>
       <div class="it-form">
-        <!-- ===== HUBSPOT FORM EMBED: paste the embed code below, replacing the placeholder div ===== -->
-        <div class="it-form-placeholder">HubSpot &ldquo;Request a Sample&rdquo; form embed goes here</div>
+        <!-- ===== HUBSPOT FORM EMBED: Request a Sample ===== -->
+        <script charset="utf-8" type="text/javascript" src="https://js.hsforms.net/forms/embed/v2.js"></script>
+        <script>
+          hbspt.forms.create({
+            portalId: "8983487",
+            formId: "9974e079-e50a-4111-abcc-fcce504f00fe",
+            region: "na1"
+          });
+        </script>
         <!-- ===== END HUBSPOT FORM EMBED ===== -->
       </div>
     </div></div></section>
