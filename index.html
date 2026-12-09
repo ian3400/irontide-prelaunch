@@ -72,7 +72,7 @@ body{margin:0;background:#092139}
 /* Request a Sample */
 .it-sample{padding:72px 0 80px;background:var(--navy2);border-top:4px solid var(--sky);scroll-margin-top:0}
 .it-sgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px;align-items:start}
-.it-form{background:var(--navy);border-left:4px solid var(--sky);padding:32px 28px;min-height:360px}
+.it-form{scroll-margin-top:16px;background:var(--navy);border-left:4px solid var(--sky);padding:32px 28px;min-height:360px}
 
 /* HubSpot form: match site styling */
 .it-form .hs-form fieldset{max-width:none!important}
@@ -193,7 +193,7 @@ body{margin:0;background:#092139}
     </div></section>
 
     <!-- SECTION 4 — REQUEST A SAMPLE (HubSpot form) -->
-    <section class="it-sample" id="request-a-sample"><div class="it-wrap"><div class="it-sgrid">
+    <section class="it-sample"><div class="it-wrap"><div class="it-sgrid">
       <div>
         <h2>Request a <span class="it-sky">Sample</span></h2>
         <hr class="it-rule">
@@ -206,7 +206,7 @@ body{margin:0;background:#092139}
           <li><svg class="it-ck" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#5FCFF9" stroke-width="2"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#5FCFF9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Dealers &amp; wholesale welcome</strong><p>Marinas, shops, and distributors can use this form to ask about stocking IronTide and wholesale pricing.</p></div></li>
         </ul>
       </div>
-      <div class="it-form">
+      <div class="it-form" id="request-a-sample">
         <!-- ===== HUBSPOT FORM EMBED: Request a Sample ===== -->
         <script charset="utf-8" type="text/javascript" src="https://js.hsforms.net/forms/embed/v2.js"></script>
         <script>
