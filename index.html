@@ -72,7 +72,45 @@ body{margin:0;background:#092139}
 /* Request a Sample */
 .it-sample{padding:72px 0 80px;background:var(--navy2);border-top:4px solid var(--sky);scroll-margin-top:0}
 .it-sgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px;align-items:start}
-.it-form{background:#fff;color:#092139;padding:32px 28px;min-height:360px}
+.it-form{background:var(--navy);border-left:4px solid var(--sky);padding:32px 28px;min-height:360px}
+
+/* HubSpot form: match site styling */
+.it-form .hs-form fieldset{max-width:none!important}
+.it-form .hs-form .hs-form-field{margin-bottom:20px}
+.it-form .hs-form fieldset.form-columns-2 .hs-form-field{width:50%;float:left;padding-right:12px}
+.it-form .hs-form fieldset.form-columns-2 .hs-form-field:last-child{padding-right:0;padding-left:12px}
+.it-form .hs-form fieldset.form-columns-2 .input{margin-right:0!important}
+.it-form .hs-form fieldset::after{content:"";display:table;clear:both}
+.it-form .hs-form label{display:block;font-family:'Industry','Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;
+  text-transform:uppercase;letter-spacing:1px;font-size:.95rem;color:#fff;margin-bottom:6px}
+.it-form .hs-form .hs-form-required{color:var(--sky);margin-left:3px}
+.it-form .hs-form legend,.it-form .hs-form .hs-field-desc{font-size:.85rem;opacity:.75;margin-bottom:6px}
+.it-form .hs-form .hs-input:not([type=checkbox]):not([type=radio]){width:100%!important;font-family:inherit;font-size:1rem;color:#fff;
+  background:var(--navy2);border:1px solid rgba(95,207,249,.35);border-radius:0;padding:12px 14px;
+  -webkit-appearance:none;appearance:none;transition:border-color .15s,box-shadow .15s}
+.it-form .hs-form textarea.hs-input{min-height:110px;resize:vertical}
+.it-form .hs-form select.hs-input{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%235FCFF9' stroke-width='2'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
+.it-form .hs-form select.hs-input option{color:#092139;background:#fff}
+.it-form .hs-form .hs-input::placeholder{color:rgba(243,253,255,.45)}
+.it-form .hs-form .hs-input:focus{outline:none;border-color:var(--sky);box-shadow:0 0 0 2px rgba(95,207,249,.35)}
+.it-form .hs-form .hs-input.invalid.error{border-color:#ff8a7a}
+.it-form .hs-form .inputs-list{list-style:none}
+.it-form .hs-form .inputs-list label{font-family:inherit;font-weight:400;text-transform:none;letter-spacing:0;font-size:.95rem;
+  display:flex;align-items:flex-start;gap:10px;cursor:pointer}
+.it-form .hs-form input[type=checkbox],.it-form .hs-form input[type=radio]{accent-color:var(--sky);width:18px;height:18px;margin-top:3px;flex:none}
+.it-form .hs-form .hs-error-msgs{list-style:none;margin-top:6px}
+.it-form .hs-form .hs-error-msg,.it-form .hs-form .hs-main-font-element{font-size:.85rem;color:#ff8a7a;text-transform:none;letter-spacing:0;font-weight:400;font-family:inherit}
+.it-form .hs-form .legal-consent-container,.it-form .hs-form .legal-consent-container p{font-size:.82rem;opacity:.8;max-width:none}
+.it-form .hs-form .legal-consent-container a,.it-form .submitted-message a{color:var(--sky)}
+.it-form .hs-form .hs-submit{margin-top:8px}
+.it-form .hs-form .hs-button{font-family:'Industry','Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;
+  font-size:1.02rem;letter-spacing:1px;padding:15px 30px;cursor:pointer;border:2px solid var(--sky);border-radius:0;
+  background:var(--sky);color:var(--navy);-webkit-appearance:none;appearance:none;transition:background .15s,border-color .15s}
+.it-form .hs-form .hs-button:hover{background:#fff;border-color:#fff}
+.it-form .hs-form .hs-button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.it-form .submitted-message{font-size:1.1rem;color:#fff}
+@media(max-width:640px){.it-form .hs-form fieldset.form-columns-2 .hs-form-field{width:100%;float:none;padding:0!important}}
 
 /* Banner bands */
 .it-bandline{padding:40px 24px;text-align:center}
@@ -161,7 +199,8 @@ body{margin:0;background:#092139}
           hbspt.forms.create({
             portalId: "8983487",
             formId: "9974e079-e50a-4111-abcc-fcce504f00fe",
-            region: "na1"
+            region: "na1",
+            css: ""  /* drop HubSpot's default styles; site styles above take over */
           });
         </script>
         <!-- ===== END HUBSPOT FORM EMBED ===== -->
